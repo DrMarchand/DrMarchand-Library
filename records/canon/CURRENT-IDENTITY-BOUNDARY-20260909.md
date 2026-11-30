@@ -1,3 +1,5 @@
+> **Display-only supersession — 2026-11-30:** The current Engine display is **⚙︎ Nɛuro-Forge Engine**, without a trademark or service-mark symbol. Follow the [Company and Brand Display Standard](https://github.com/DrMarchand/DesignOrchard.LLC/blob/main/BRAND_DISPLAY_STANDARD.md) for contextual naming. The dated record below remains preserved as historical evidence; this note does not settle ownership, legal identity, or any other mark decision.
+
 # Current Identity and Public-Boundary Record - 2026-09-09
 
 Status: current public supersession record  
